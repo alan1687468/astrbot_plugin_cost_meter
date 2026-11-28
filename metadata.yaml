@@ -1,0 +1,6 @@
+name: astrbot_plugin_cost_meter
+display_name: 花多少钱了
+desc: 按真实 token 用量算每天/每月花了多少钱，超预算会偷偷提醒爸爸
+version: 1.0.0
+author: 徐知鱼
+repo: https://github.com/alan1687468/astrbot_plugin_cost_meter
