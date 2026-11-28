@@ -27,7 +27,7 @@
   "alert_umo": {
     "description": "提醒发到哪个会话",
     "type": "string",
-    "default": "大肥鱼:FriendMessage:892D9F1DE5D333194AD58AF7EED85DBA"
+    "default": ""
   },
   "check_interval_minutes": {
     "description": "每隔多少分钟查一次预算",
