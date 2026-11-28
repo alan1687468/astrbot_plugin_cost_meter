@@ -29,7 +29,6 @@ def _candidates_db():
     return [
         os.path.join(root, "data_v4.db"),
         os.path.join(root, "data", "data_v4.db"),
-        r"D:\bots\dafeiyu\AstrBotBot\data\data_v4.db",
     ]
 
 
